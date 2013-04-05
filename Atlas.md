@@ -3,7 +3,7 @@ The atlas class creates an object that contains an atlas of quads.
 ---------------------------------------------------------------------------------------------------
 **atlas.new(imageW,imageH,quadW,quadH[,atlasW,atlasH,ox,oy,xspacing,yspacing])**
 
-Returns a new atlas object. The atlas object is a grid of quads, indexed by their row and column number. The row index increases from top to bottom, and the column index increases from left to right. The **atlasW** `quadW` and **atlasH** `quadH` parameters are the dimensions of your sheet containing the sprites or tiles. **ox** `0` and **oy** `0` are the origin offsets for your sheet from the top left corner of the image. **xspacing** `0` and **yspacing** `0` specifies the spacing between the quads.
+Returns a new atlas object. The atlas object is a grid of quads, indexed by their row and column number. The row index increases from top to bottom, and the column index increases from left to right. The **atlasW** `default: quadW` and **atlasH** `default: quadH` parameters are the dimensions of your sheet containing the sprites or tiles. **ox** `default: 0` and **oy** `default: 0` are the origin offsets for your sheet from the top left corner of the image. **xspacing** `default: 0` and **yspacing** `default: 0` specifies the spacing between the quads.
 
 ---------------------------------------------------------------------------------------------------
 **atlas:getRows()**
