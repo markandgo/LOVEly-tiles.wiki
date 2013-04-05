@@ -3,7 +3,7 @@ The map class is used to create a drawable map object.
 ---------------------------------------------------------------------------------------------------
 **map.new(image,atlas[, tw,th])**
 
-Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `quadwidth` and tileheight `quadheight` parameters are optional.
+Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: quadwidth` and tileheight `default: quadheight` parameters are optional.
 
 ---------------------------------------------------------------------------------------------------
 **map:setAtlasIndex(tx,ty[,index])**
@@ -18,7 +18,7 @@ Get the atlas index of a tile. Returns a number or nil if nothing is assigned.
 ---------------------------------------------------------------------------------------------------
 **map:setProperty(tx,ty,v)**
 
-Assigns a custom value to the tile coordinates. This is similar to **grid:set**. Could be useful for tagging additional information of a tile.
+Assigns a custom value to the tile coordinates. This is similar to **grid:set**. Could be useful for tagging additional information to a tile.
 
 ---------------------------------------------------------------------------------------------------
 **map:getProperty(tx,ty)**
