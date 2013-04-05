@@ -1,5 +1,3 @@
-## mapdata ###################################################
-	
 Mapdata is a subclass of the grid. It converts a map data into a useful mapdata object.
 
 ---------------------------------------------------------------------------------------------------
