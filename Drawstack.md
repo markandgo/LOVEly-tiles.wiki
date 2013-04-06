@@ -28,7 +28,7 @@ Remove all layers.
 ---------------------------------------------------------------------------------------------------
 **drawstack:swap(index,index2)**
 
-Swap two given layer indices.
+Swap two layers given their indices.
 
 ---------------------------------------------------------------------------------------------------
 **drawstack:move(index,direction)**
