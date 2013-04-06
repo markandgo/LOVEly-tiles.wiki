@@ -26,11 +26,6 @@ Remove a layer at the given index.
 Remove all layers.
 
 ---------------------------------------------------------------------------------------------------
-**drawstack:copy(index)**
-
-Copy a layer and insert it to index+1.
-
----------------------------------------------------------------------------------------------------
 **drawstack:swap(index,index2)**
 
 Swap two given layer indices.
