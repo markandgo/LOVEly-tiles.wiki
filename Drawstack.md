@@ -8,7 +8,7 @@ Returns a new drawstack object for managing layers.
 ---------------------------------------------------------------------------------------------------
 **drawstack:add(layer,index[,xtransfactor,ytransfactor,isDrawable])**
 
-Insert a layer at the given index. Index must start at 1 and must be sequenced so that 1,2,3,... . If no layer is specified, one will be created automatically. If no index is specified, the layer is inserted at the top of the stack. Works similar to **table.insert**. **xtransfactor** `default: 0` and **ytransfactor** `default: 0` affects how much translation is done with **drawstack:translation** such that **translation = transfactor * delta**. **isDrawable** `true` accepts a boolean; true if the layer is visible.
+Insert a layer at the given index. Index must start at 1 and must be sequenced so that 1,2,3,... . If no layer is specified, one will be created automatically. If no index is specified, the layer is inserted at the top of the stack. Works similar to **table.insert**. **xtransfactor** `default: 0` and **ytransfactor** `default: 0` affects how much translation is done with **drawstack:translation** such that **translation = transfactor * delta**. **isDrawable** `default: true` accepts a boolean; true if the layer is visible.
 
 ---------------------------------------------------------------------------------------------------
 **drawstack:addObj(obj[,index,position])**
