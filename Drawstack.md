@@ -61,9 +61,19 @@ Translates the drawstack and apply the translation factors per layer.
 Sets the absolute translation.
 
 ---------------------------------------------------------------------------------------------------
+**drawstack:getTranslation(x,y)**
+
+Get the total translation.
+
+---------------------------------------------------------------------------------------------------
 **drawstack:setTransFactors(index,xfactor,yfactor)**
 
 Sets the x and y translation factors for the given layer.
+
+---------------------------------------------------------------------------------------------------
+**drawstack:getTransFactors(index)**
+
+Returns two values: the first value is the x translation factor, and the second value is the y translation factor
 
 ---------------------------------------------------------------------------------------------------
 **drawstack:draw(...)**
