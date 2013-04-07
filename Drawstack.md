@@ -8,12 +8,7 @@ Returns a new drawstack object for managing layers.
 ---------------------------------------------------------------------------------------------------
 **drawstack:add(layer,index[,xtransfactor,ytransfactor,isDrawable])**
 
-Insert a layer at the given index. Index must start at 1 and must be sequenced so that 1,2,3,... . If no layer is specified, one will be created automatically. If no index is specified, the layer is inserted at the top of the stack. Works similar to **table.insert**. **xtransfactor** `default: 0` and **ytransfactor** `default: 0` affects how much translation is done with **drawstack:translation** such that **translation = transfactor * delta**. **isDrawable** `default: true` accepts a boolean; true if the layer is visible.
-
----------------------------------------------------------------------------------------------------
-**drawstack:addObj(obj[,index,position])**
-
-Add a table to to the drawstack at the given layer index and position in the layer. All tables must have a draw method ( **obj:draw** ). If no index is given, The object is inserted into the last layer. If no position is given, add the table to the last position in the layer. 
+Insert a layer at the given index. A layer is a generic table with a draw method ( **layer:draw** ). Index must start at 1 and must be sequenced so that 1,2,3,... . If no index is specified, the layer is inserted at the top of the stack. Works similar to **table.insert**. **xtransfactor** `default: 0` and **ytransfactor** `default: 0` affects how much translation is done with **drawstack:translation** such that **translation = transfactor * delta**. **isDrawable** `default: true` accepts a boolean; true if the layer is visible.
 
 ---------------------------------------------------------------------------------------------------
 **drawstack:remove(index)**
@@ -36,19 +31,9 @@ Swap two layers given their indices.
 Move a layer up or down. **direction** accepts the string "up" or "down".
 
 ---------------------------------------------------------------------------------------------------
-**drawstack:merge(index,direction)**
-
-Merge a layer up or down.
-
----------------------------------------------------------------------------------------------------
 **drawstack:sort(func)**
 
 Sort the layers with the given callback **func** like **table.sort**.
-
----------------------------------------------------------------------------------------------------
-**drawstack:sortObj(index,func)**
-
-Sort the objects for the given layer.
 
 ---------------------------------------------------------------------------------------------------
 **drawstack:totalLayers()**
@@ -83,4 +68,4 @@ Sets the x and y translation factors for the given layer.
 ---------------------------------------------------------------------------------------------------
 **drawstack:draw(...)**
 
-Draw all layers and pass additional arguments to each object such that **object:draw(...)**.
+Draw all layers and pass additional arguments to each layer ( **layer:draw(...)** ).
