@@ -31,6 +31,16 @@ Returns the width and height of each quad.
 Returns the viewport **x,y,w,h** of a specific quad. The **index** can be a number or a table that contains the column index as the first element and the row index as the second element. For the numerical **index**, quads are counted by columns from the first row to the last row.
 
 ---------------------------------------------------------------------------------------------------
+**atlas:setProperty(index,value)**
+
+Assigns a custom value to an index.
+
+---------------------------------------------------------------------------------------------------
+**atlas:getProperty(index)**
+
+Returns the assigned value of an index.
+
+---------------------------------------------------------------------------------------------------
 **atlas:draw(image,index[,...])**
 
 Draws a quad with the specified image and index. **...** are standard drawing parameters in LOVE.
