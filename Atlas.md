@@ -16,7 +16,7 @@ Returns the number of rows in the atlas.
 Returns the number of columns in the atlas.
 
 ---------------------------------------------------------------------------------------------------
-**atlas:geImageSize()**
+**atlas:getImageSize()**
 
 Returns the width and height of the image (not the atlas).
 
