@@ -10,4 +10,6 @@ Follow a link to get more information about a module.
 
 **[Isomap](https://github.com/markandgo/LOVEly-tiles/wiki/Isomap)**
 
-**[Drawstack](https://github.com/markandgo/LOVEly-tiles/wiki/Drawstack)**
+**[Drawlist](https://github.com/markandgo/LOVEly-tiles/wiki/Drawlist)**
+
+**[Loader](https://github.com/markandgo/LOVEly-tiles/wiki/Loader)**

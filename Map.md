@@ -3,12 +3,51 @@ The map class is used to create a drawable map object.
 ---------------------------------------------------------------------------------------------------
 **map.new(image,atlas[, tw,th])**
 
-Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: quadwidth` and tileheight `default: quadheight` parameters are optional.
+or
+
+**map(image,atlas[, tw,th])**
+
+Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: quadwidth` and tileheight `default: tilewidth or quadheight` parameters are optional.
 
 ---------------------------------------------------------------------------------------------------
-**map:setAtlasIndex(tx,ty[,index])**
+**map:export()**
 
-Assign an atlas index to a tile. The index parameter accepts a table or number like an atlas. If no index is given, the tile will not be drawn. Assigning an index will reset the angle and flip status.
+Exports the map data as an array. The array is a list of tile indices and fields **width** and **height** for the map size. Empty tiles have the **0** index. Note that the tiles are sorted by columns then by rows.
+
+---------------------------------------------------------------------------------------------------
+**map:setAtlasPath(path)**
+
+Sets the relative path and filename of the atlas when saving. The path is relative to the directory containing the saved map. If nothing is set, the atlas is saved with a default name, "mapname.atlas".
+
+---------------------------------------------------------------------------------------------------
+**map:getAtlasPath()**
+
+Returns the relative path for the atlas.
+
+---------------------------------------------------------------------------------------------------
+**map:setImagePath(path)**
+
+Sets the relative path and filename of the image. This **MUST** be set for the map loader to find the image.
+
+---------------------------------------------------------------------------------------------------
+**map:getImagePath()**
+
+Returns the relative path to the image.
+
+---------------------------------------------------------------------------------------------------
+**map:getAtlas()**
+
+Returns the **atlas** used by the map.
+
+---------------------------------------------------------------------------------------------------
+**map:getTileSize()**
+
+Returns the width and height of each tiles.
+
+---------------------------------------------------------------------------------------------------
+**map:setAtlasIndex(tx,ty[,index,angle,flipx,flipy])**
+
+Assign an atlas index to a tile. The index parameter accepts a table or number like an atlas. If no index is given, the tile will not be drawn. Assigning an index will reset the angle and flip status or use the optional arguments.
 
 ---------------------------------------------------------------------------------------------------
 **map:getAtlasIndex(tx,ty)**
@@ -38,12 +77,12 @@ Returns the image in use by the map.
 ---------------------------------------------------------------------------------------------------
 **map:setFlip(tx,ty,flipx,flipy)**
 
-Sets the flip status of a tile. **flipx** must be true to flip horizontally and likewise for **flipy** to flip vertically.
+Sets the flip status of a tile. **flipx** and **flipy** must be true to flip horizontally and vertically, respectively.
 
 ---------------------------------------------------------------------------------------------------
 **map:getFlip(tx,ty)**
 
-Returns the flip status of a tile. Two values are returned; the first value is true if the tile is flipped horizontally and likewise for the second value for a vertical flip.
+Returns the flip status as two values; they are **flipx** and **flipy**.
 
 ---------------------------------------------------------------------------------------------------
 **map:setAngle(tx,ty,angle)**
@@ -56,11 +95,16 @@ Sets the angle in radians of a tile. All tiles have a starting angle of 0.
 Returns the angle of a tile.
 
 ---------------------------------------------------------------------------------------------------
-**map:setViewport(x,y,w,h)**
+**map:setViewport([x,y,w,h])**
 
-Sets the rectangular viewport. All sprite batches found in viewing range are drawn. The parameters are relative to the origin, which is located at the top left corner of tile (1,1). Note that graphical transformations are not applied.
+Sets the rectangular viewport. All sprite batches found in viewing range are drawn. If nothing is specified, draw everything. The parameters are relative to the origin, which is located at the top left corner of tile (1,1). The arguments are not corrected for graphical transformations.
 
 ---------------------------------------------------------------------------------------------------
-**map:draw(x,y,r,sx,sy,ox,oy,kx,ky)**
+**map:draw([x,y,r,sx,sy,ox,oy,kx,ky])**
 
 Draws the map. The parameters are like the ones in love.graphics.draw. The draw origin is by default located at the top left corner of tile (1,1).
+
+---------------------------------------------------------------------------------------------------
+**map(tx,ty)**
+
+Shortcut for **map:getAtlasIndex**

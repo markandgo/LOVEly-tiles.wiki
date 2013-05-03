@@ -3,6 +3,10 @@ The grid class stores a matrix of values.
 ---------------------------------------------------------------------------------------------------
 **grid.new()**
 
+or
+
+**grid()**
+
 Returns a new grid object.
 
 ---------------------------------------------------------------------------------------------------
@@ -34,3 +38,8 @@ Returns an iterator. The iterator function iterates through all non-nil values i
 **grid:map(func)**
 
 Iterates through all coordinates and call **func** to set new values such that **newv = func(x,y,v)**.
+
+---------------------------------------------------------------------------------------------------
+**grid(x,y)**
+
+Shortcut for **grid:get**

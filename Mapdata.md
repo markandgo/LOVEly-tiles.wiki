@@ -1,4 +1,4 @@
-The mapdata module contains functions for iterating map data.
+The mapdata module contains functions for iterating map data. Note that the orientation is assumed to be +x going right and +y going down.
 
 ---------------------------------------------------------------------------------------------------
 **mapdata.imageData(imagedata)**
