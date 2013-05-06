@@ -13,7 +13,7 @@ Returns an iterator which iterates through all non-space characters; each space 
 ---------------------------------------------------------------------------------------------------
 **mapdata.array(array,width,height)**
 
-Returns an iterator which iterates through all values in the array. The returned values for each iteration are **x,y,v**. The **width** and **height** parameters accept the dimensions of the map.
+Returns an iterator which iterates through all values in the array. The returned values for each iteration are **x,y,v**. The **width** and **height** arguments are the dimensions of the map.
 
 ---------------------------------------------------------------------------------------------------
 **mapdata.grid(grid)**

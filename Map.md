@@ -7,7 +7,7 @@ or
 
 **map(image,atlas[, tw,th])**
 
-Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: quadwidth` and tileheight `default: tilewidth or quadheight` parameters are optional.
+Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: quadwidth` and tileheight `default: tilewidth or quadheight` arguments are optional.
 
 ---------------------------------------------------------------------------------------------------
 **map:export()**
@@ -97,12 +97,12 @@ Returns the angle of a tile.
 ---------------------------------------------------------------------------------------------------
 **map:setViewport([x,y,w,h])**
 
-Sets the rectangular viewport. All sprite batches found in viewing range are drawn. If nothing is specified, draw everything. The parameters are relative to the origin, which is located at the top left corner of tile (1,1). The arguments are not corrected for graphical transformations.
+Sets the rectangular viewport. All sprite batches found in viewing range are drawn. If nothing is specified, draw everything. The values are relative to the origin, which is located at the top left corner of tile (1,1). The arguments are not corrected for graphical transformations.
 
 ---------------------------------------------------------------------------------------------------
 **map:draw([x,y,r,sx,sy,ox,oy,kx,ky])**
 
-Draws the map. The parameters are like the ones in love.graphics.draw. The draw origin is by default located at the top left corner of tile (1,1).
+Draws the map. The arguments are like the ones in love.graphics.draw. The draw origin is by default located at the top left corner of tile (1,1).
 
 ---------------------------------------------------------------------------------------------------
 **map(tx,ty)**
