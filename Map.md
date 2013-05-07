@@ -7,7 +7,7 @@ or
 
 **map(image,atlas[, tw,th])**
 
-Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: quadwidth` and tileheight `default: tilewidth or quadheight` arguments are optional.
+Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: quadwidth` and tileheight `default: tilewidth or quadheight` arguments are optional. **setViewRange** must also be used to draw the map.
 
 ---------------------------------------------------------------------------------------------------
 **map:export()**
@@ -95,9 +95,9 @@ Sets the angle in radians of a tile. All tiles have a starting angle of 0.
 Returns the angle of a tile.
 
 ---------------------------------------------------------------------------------------------------
-**map:setViewport([x,y,w,h])**
+**map:setViewRange(x1,y1,x2,y2)**
 
-Sets the rectangular viewport. All sprite batches found in viewing range are drawn. If nothing is specified, draw everything. The values are relative to the origin, which is located at the top left corner of tile (1,1). The arguments are not corrected for graphical transformations.
+Sets the viewing range of tiles. All sprite batches found in viewing range are drawn. Note that the origin is located on the top left corner of tile (1,1). For example, to draw from tile (1,1) to tile (2,2), do **map:setViewRange(1,1,2,2)**.
 
 ---------------------------------------------------------------------------------------------------
 **map:draw([x,y,r,sx,sy,ox,oy,kx,ky])**
