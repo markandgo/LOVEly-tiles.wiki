@@ -2,6 +2,8 @@ The tmx loader module loads a tmx map and converts it to a drawlist/map/atlas. A
 as a tmx file with the tmx saver module (Only maps/isomaps/objectgroups/imagelayers can be saved). Note that 
 using the regular saver to save a tmx map will not save tmx specific features (opacity, tileoffset, etc).
 
+Only **one** tileset is allowed per layer. If a layer uses more than one tileset, the loader will error out.
+
 ---------------------------------------------------------------------------------------------------
 
 To use the tmxloader: 
