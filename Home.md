@@ -13,3 +13,5 @@ Follow a link to get more information about a module.
 **[Drawlist](https://github.com/markandgo/LOVEly-tiles/wiki/Drawlist)**
 
 **[Loader](https://github.com/markandgo/LOVEly-tiles/wiki/Loader)**
+
+**[TMX Loader](https://github.com/markandgo/LOVEly-tiles/wiki/TMXLoader)**
