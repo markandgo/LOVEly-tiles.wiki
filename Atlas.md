@@ -7,9 +7,14 @@ or
 
 **atlas(imageW,imageH,quadW[,quadH,atlasW,atlasH,ox,oy,xspacing,yspacing])**
 
-Returns a new atlas object. The atlas object is a grid of quads, indexed by their row and column number. The row index increases from top to bottom, and the column index increases from left to right.
+Returns a new atlas object. The atlas object is a grid of quads, indexed by their row and column number. The 
+row index increases from top to bottom, and the column index increases from left to right.
 
-The **quadW** and **quadH** `default: quadW` arguments are the quads' dimensions. The **atlasW** `default: imageW` and **atlasH** `default: imageH` arguments are the dimensions of your sheet containing the sprites or tiles. **ox** `default: 0` and **oy** `default: 0` are the origin offsets for your sheet from the top left corner of the image. **xspacing** `default: 0` and **yspacing** `default: 0` specifies the spacing between the quads.
+The **quadW** and **quadH** `default: quadW` arguments are the quads' dimensions. The **atlasW** `default: 
+imageW` and **atlasH** `default: imageH` arguments are the dimensions of your sheet containing the sprites or 
+tiles. **ox** `default: 0` and **oy** `default: 0` are the origin offsets for your sheet from the top left 
+corner of the image. **xspacing** `default: 0` and **yspacing** `default: 0` specifies the spacing between the 
+quads.
 
 ---------------------------------------------------------------------------------------------------
 **atlas:getRows()**
@@ -44,7 +49,9 @@ Returns the width and height of each quad.
 ---------------------------------------------------------------------------------------------------
 **atlas:getqViewport(index)**
 
-Returns the viewport **x,y,w,h** of a specific quad. The **index** can be a number or a table that contains the column index as the first element and the row index as the second element. For the numerical **index**, the number starts at 1 and count left to right from the first row to the last row.
+Returns the viewport **x,y,w,h** of a specific quad. The **index** can be a number or a table that contains 
+the column index as the first element and the row index as the second element. For the numerical **index**, 
+the number starts at 1 and count left to right from the first row to the last row.
 
 ---------------------------------------------------------------------------------------------------
 **atlas:setProperty(index,value)**

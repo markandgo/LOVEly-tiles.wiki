@@ -27,7 +27,8 @@ Clears the grid of all values.
 ---------------------------------------------------------------------------------------------------
 **grid:rectangle(x,y,x2,y2[,skipNil])**
 
-Returns an iterator. The iterator function iterates over all coordinates in the rectangle and returns **x,y,v**. If **skipNil** is **true**, then the iterator will skip all nil values.
+Returns an iterator. The iterator function iterates over all coordinates in the rectangle and returns **x,y,v**. 
+If **skipNil** is **true**, then the iterator will skip all nil values.
 
 ---------------------------------------------------------------------------------------------------
 **grid:iterate()**

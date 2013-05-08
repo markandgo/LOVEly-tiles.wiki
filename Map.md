@@ -7,17 +7,21 @@ or
 
 **map(image,atlas[, tw,th])**
 
-Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: quadwidth` and tileheight `default: tilewidth or quadheight` arguments are optional. **setViewRange** must also be used to draw the map.
+Returns an empty map object. A map object is a collection of sprite batches. The tilewidth `default: 
+quadwidth` and tileheight `default: tilewidth or quadheight` arguments are optional. **setViewRange** must 
+also be used to draw the map.
 
 ---------------------------------------------------------------------------------------------------
 **map:export()**
 
-Exports the map data as an array. The array is a list of tile indices and fields **width** and **height** for the map size. Empty tiles have the **0** index. Note that the tiles are sorted by columns then by rows.
+Exports the map data as an array. The array is a list of tile indices and fields **width** and **height** for 
+the map size. Empty tiles have the **0** index. Note that the tiles are sorted by columns then by rows.
 
 ---------------------------------------------------------------------------------------------------
 **map:setAtlasPath(path)**
 
-Sets the relative path and filename of the atlas when saving. The path is relative to the directory containing the saved map. If nothing is set, the atlas is saved with a default name, "mapname.atlas".
+Sets the relative path and filename of the atlas when saving. The path is relative to the directory containing 
+the saved map. If nothing is set, the atlas is saved with a default name, "mapname.atlas".
 
 ---------------------------------------------------------------------------------------------------
 **map:getAtlasPath()**
@@ -47,7 +51,9 @@ Returns the width and height of each tiles.
 ---------------------------------------------------------------------------------------------------
 **map:setAtlasIndex(tx,ty[,index,angle,flipx,flipy])**
 
-Assign an atlas index to a tile. The index parameter accepts a table or number like an atlas. If no index is given, the tile will not be drawn. Assigning an index will reset the angle and flip status or use the optional arguments.
+Assign an atlas index to a tile. The index parameter accepts a table or number like an atlas. If no index is 
+given, the tile will not be drawn. Assigning an index will reset the angle and flip status or use the optional 
+arguments.
 
 ---------------------------------------------------------------------------------------------------
 **map:getAtlasIndex(tx,ty)**
@@ -57,7 +63,8 @@ Get the atlas index of a tile. Returns a number or nil if nothing is assigned.
 ---------------------------------------------------------------------------------------------------
 **map:setProperty(tx,ty,v)**
 
-Assigns a custom value to the tile coordinates. This is similar to **grid:set**. Could be useful for tagging additional information to a tile.
+Assigns a custom value to the tile coordinates. This is similar to **grid:set**. Could be useful for tagging 
+additional information to a tile.
 
 ---------------------------------------------------------------------------------------------------
 **map:getProperty(tx,ty)**
@@ -77,7 +84,8 @@ Returns the image in use by the map.
 ---------------------------------------------------------------------------------------------------
 **map:setFlip(tx,ty,flipx,flipy)**
 
-Sets the flip status of a tile. **flipx** and **flipy** must be true to flip horizontally and vertically, respectively.
+Sets the flip status of a tile. **flipx** and **flipy** must be true to flip horizontally and vertically, 
+respectively.
 
 ---------------------------------------------------------------------------------------------------
 **map:getFlip(tx,ty)**
@@ -97,12 +105,15 @@ Returns the angle of a tile.
 ---------------------------------------------------------------------------------------------------
 **map:setViewRange(x1,y1,x2,y2)**
 
-Sets the viewing range of tiles. All sprite batches found in viewing range are drawn. Note that the origin is located on the top left corner of tile (1,1). For example, to draw from tile (1,1) to tile (2,2), do **map:setViewRange(1,1,2,2)**.
+Sets the viewing range of tiles. All sprite batches found in viewing range are drawn. Note that the origin is 
+located on the top left corner of tile (1,1). For example, to draw from tile (1,1) to tile (2,2), do 
+**map:setViewRange(1,1,2,2)**.
 
 ---------------------------------------------------------------------------------------------------
 **map:draw([x,y,r,sx,sy,ox,oy,kx,ky])**
 
-Draws the map. The arguments are like the ones in love.graphics.draw. The draw origin is by default located at the top left corner of tile (1,1).
+Draws the map. The arguments are like the ones in love.graphics.draw. The draw origin is by default located at 
+the top left corner of tile (1,1).
 
 ---------------------------------------------------------------------------------------------------
 **map(tx,ty)**
