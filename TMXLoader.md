@@ -116,6 +116,11 @@ The loader also adds extra class functions. See below:
 Returns `x,y`, which are the tile offsets of the tileset.
 
 ---------------------------------------------------------------------------------------------------
+**atlas:setTileOffsets(x,y)**
+
+Sets the tile offsets for the tileset.
+
+---------------------------------------------------------------------------------------------------
 **atlas:getTilesetProperty(name)**
 
 Returns `value` for the associated `name`. The properties are the same as the ones under tileset properties.
