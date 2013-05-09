@@ -115,7 +115,8 @@ Addons
 	
 The loader also adds extra class functions. See below:
 
----------------------------------------------------------------------------------------------------
+## Atlas ########################################################################################
+
 **atlas:getTileOffsets()**
 
 Returns `x,y`, which are the tile offsets of the tileset.
@@ -141,7 +142,8 @@ or booleans.
 
 Tile properties can be retrieved this way. Note that `index = local_id + 1`.
 
----------------------------------------------------------------------------------------------------
+## Map ##########################################################################################
+
 **map:getOpacity()**
 
 Returns the opacity of the layer.
@@ -162,7 +164,8 @@ Returns `value` for the associated `name`. The properties are the same as the on
 Set a `name` and `value` as a property for the layer. The `name` and `value` can only be strings, numbers, 
 or booleans.
 
----------------------------------------------------------------------------------------------------
+## Drawlist #####################################################################################
+
 **drawlist:getLayerName(name)**
 
 Returns a layer given its name.
