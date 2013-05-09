@@ -15,11 +15,16 @@ To use the tmxloader:
 	
 	-- load by chunks with chunk size 1000
 	-- useful for background loading
-	loader = tmxloader('map.tmx','chunk',1000)
+	
+	-- returns empty drawlist as first and chunkloader (or error) as second value
+	drawlist,chunkloader = tmxloader('map.tmx','chunk',1000)
+	if not drawlist then error(chunkloader) end
+	
+	-- call chunkloader to fill in drawlist
 	repeat
-		local map,err = loader()
+		local done,err = chunkloader()
 		if err then error(err) end
-	until map
+	until done
 ````	
 
 To use the tmxsaver: 
