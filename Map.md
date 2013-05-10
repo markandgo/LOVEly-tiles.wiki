@@ -12,10 +12,12 @@ quadwidth` and tileheight `default: tilewidth or quadheight` arguments are optio
 also be used to draw the map.
 
 ---------------------------------------------------------------------------------------------------
-**map:export()**
+**map:export(dimension[,reverse])**
 
-Exports the map data as an array. The array is a list of tile indices and fields **width** and **height** for 
-the map size. Empty tiles have the **0** index. Note that the tiles are sorted by columns then by rows.
+Exports the map data as a 1d or 2d array. The array has fields **width** and **height** for 
+the map size. If the array is 2d, tile indices can be accessed by `array[x][y]`. If `reverse` is `true`, 
+the 2d array is accessed by `array[y][x]`. Empty tiles have the **0** index. For 1d array, the tiles are 
+sorted by columns then by rows.
 
 ---------------------------------------------------------------------------------------------------
 **map:setAtlasPath(path)**
