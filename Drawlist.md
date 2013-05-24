@@ -53,7 +53,8 @@ Swap two layers given their indices.
 ---------------------------------------------------------------------------------------------------
 **drawlist:move(index,direction)**
 
-Move a layer up or down. **direction** accepts the string "up" or "down".
+Move a layer "up"/"down"/"front"/"back". Layers on the bottom are prioritized first, and the front layer is 
+drawn before every other layer.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:sort(func)**
@@ -100,6 +101,17 @@ Sets the x and y `default: xfactor` translation factors for the given layer.
 
 Returns two values: the first value is the x translation factor, and the second value is the y translation 
 factor
+
+---------------------------------------------------------------------------------------------------
+**drawlist:iterate()**
+
+Returns an iterator for the layers. It functions the same as **ipairs**.
+
+---------------------------------------------------------------------------------------------------
+**drawlist:callback(callback_name,...)**
+
+Pass a callback and arguments to each layer in order. If a layer has a function with the matching name, call 
+the function with the arguments (**layer[callback_name](layer,...)**)
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:draw(...)**
