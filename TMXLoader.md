@@ -14,18 +14,19 @@ when saving the drawlist.
 To use the tmxloader: 
 
 ````lua
+	-- This is the standard way of loading the entire map.
 	tmxloader    = require 'tmxloader'
 	drawlist,err = tmxloader('map.tmx')
 	if err then error(err) end
 	
-	-- load by chunks with chunk size 1000
-	-- useful for background loading
-	
-	-- returns empty drawlist as first and chunkloader (or error) as second value
-	drawlist,chunkloader = tmxloader('map.tmx','chunk',1000)
+	-- One can also load a map in chunks, which is useful for background loading.
+	-- The second argument represents the size of each chunk.
+	-- Smaller chunks take longer to load.
+	drawlist,chunkloader = tmxloader('map.tmx',1000)
 	if not drawlist then error(chunkloader) end
 	
-	-- call chunkloader to fill in drawlist
+	-- Call the chunkloader to fill in the empty drawlist.
+	-- The chunkloader returns true when loading is finished.
 	repeat
 		local done,err = chunkloader()
 		if err then error(err) end
