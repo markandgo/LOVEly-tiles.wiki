@@ -104,6 +104,8 @@ The imagelayer layer has the following table structure:
 		trans    = trans (hex string),
 		image    = Image,
 		imagepath= source,
+		width    = width,  -- imagelayer width
+		height   = height, -- imagelayer height
 	}
 ````
 
