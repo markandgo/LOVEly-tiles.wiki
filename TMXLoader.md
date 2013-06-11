@@ -20,8 +20,7 @@ To use the tmxloader:
 	if err then error(err) end
 	
 	-- One can also load a map in chunks, which is useful for background loading.
-	-- The second argument represents the size of each chunk.
-	-- Smaller chunks take longer to load.
+	-- The second argument represents the size of each chunk when calling the chunkloader.
 	drawlist,chunkloader = tmxloader('map.tmx',1000)
 	if not drawlist then error(chunkloader) end
 	
