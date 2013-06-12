@@ -20,23 +20,34 @@ the 2d array is accessed by `array[y][x]`. Empty tiles have the **0** index. For
 sorted by columns then by rows.
 
 ---------------------------------------------------------------------------------------------------
-**map:setAtlasPath(path)**
+**map:setLayerName(filename)**
 
-Sets the relative path and filename of the atlas when saving. The path is relative to the directory containing 
+Sets the filename (and path) of the map when saving. The path is relative to the directory containing 
+the saved drawlist.
+
+---------------------------------------------------------------------------------------------------
+**map:getLayerName()**
+
+Returns the filename of the map.
+
+---------------------------------------------------------------------------------------------------
+**map:setAtlasName(filename)**
+
+Sets the filename (and path) of the atlas when saving. The path is relative to the directory containing 
 the saved map. If nothing is set, the atlas is saved with a default name, "mapname.atlas".
 
 ---------------------------------------------------------------------------------------------------
-**map:getAtlasPath()**
+**map:getAtlasName()**
 
 Returns the relative path for the atlas.
 
 ---------------------------------------------------------------------------------------------------
-**map:setImagePath(path)**
+**map:setImageName(filename)**
 
-Sets the relative path and filename of the image. This **MUST** be set for the map loader to find the image.
+Sets the filename (and path) of the image. This **MUST** be set for the map loader to find the image.
 
 ---------------------------------------------------------------------------------------------------
-**map:getImagePath()**
+**map:getImageName()**
 
 Returns the relative path to the image.
 

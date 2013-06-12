@@ -10,18 +10,6 @@ or
 Returns a new drawlist object for managing layers.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:setLayerPath(index,path)**
-
-Sets the relative path and filename of a layer when saving. The path is relative to the directory containing 
-the saved drawlist. If no path is set, the filename defaults to "drawlistname_layer_index.map". If the layer 
-is not a **map** or **isomap**, it will be skipped when saving.
-
----------------------------------------------------------------------------------------------------
-**drawlist:getLayerPath(index)**
-
-Returns the relative path of a layer.
-
----------------------------------------------------------------------------------------------------
 **drawlist:getLayer(index)**
 
 Returns the layer at the given index.

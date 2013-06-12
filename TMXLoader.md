@@ -5,8 +5,8 @@ A drawlist can also be saved as a tmx file with the tmx saver module (Only
 maps/isomaps/objectgroups/imagelayers can be saved). Note that using the regular saver to save a tmx map 
 will not save tmx specific features (opacity, tileoffset, etc).
 
-The names of tilesets are stored with **layer:setAtlasPath** as `name.atlas`. The names of tilelayers 
-are stored with **drawlist:setLayerPath** as `name.map`. The names are used (minus the `.extension`) 
+The names of tilesets are stored with **layer:setAtlasName** as `name.atlas`. The names of tilelayers 
+are stored with **layer:setLayerName** as `name.map`. The names are used (minus the `.extension`) 
 when saving the drawlist.
 
 ---------------------------------------------------------------------------------------------------
@@ -103,7 +103,7 @@ The imagelayer layer has the following table structure:
 		__element= 'imagelayer'
 		trans    = trans (hex string),
 		image    = Image,
-		imagepath= source,
+		imagename= source,
 		width    = width,  -- imagelayer width
 		height   = height, -- imagelayer height
 	}
