@@ -109,11 +109,6 @@ Returns the layer for the given name.
 
 The following functions are available when using the TMX loader.
 
-**drawlist:getLayerName(name)**
-
-Returns a layer given its name.
-
----------------------------------------------------------------------------------------------------
 **drawlist:getAtlas(name)**
 
 Returns an atlas given its name.
