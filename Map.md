@@ -132,3 +132,27 @@ the top left corner of tile (1,1).
 **map(tx,ty)**
 
 Shortcut for **map:getAtlasIndex**
+
+## TMX Related ########################
+
+The following functions are available when using the TMX loader.
+
+**map:getOpacity()**
+
+Returns the opacity of the layer.
+
+---------------------------------------------------------------------------------------------------
+**map:setOpacity(opacity)**
+
+Sets the opacity of the layer. It must be value from 0 to 1.
+
+---------------------------------------------------------------------------------------------------
+**map:getLayerProperty(name)**
+
+Returns `value` for the associated `name`. The properties are the same as the ones under layer properties.
+
+---------------------------------------------------------------------------------------------------
+**map:setLayerProperty(name,value)**
+
+Set a `name` and `value` as a property for the layer. The `name` and `value` can only be strings, numbers, 
+or booleans.

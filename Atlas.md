@@ -72,3 +72,32 @@ Draws a quad with the specified image and index. **...** are standard drawing ar
 **atlas(index)**
 
 This is a shortcut for **atlas:getqViewport**
+
+## TMX Related ########################
+
+The following functions are available when using the TMX loader.
+
+**atlas:getTileOffsets()**
+
+Returns `x,y`, which are the tile offsets of the tileset.
+
+---------------------------------------------------------------------------------------------------
+**atlas:setTileOffsets(x,y)**
+
+Sets the tile offsets for the tileset.
+
+---------------------------------------------------------------------------------------------------
+**atlas:getTilesetProperty(name)**
+
+Returns `value` for the associated `name`. The properties are the same as the ones under tileset properties.
+
+---------------------------------------------------------------------------------------------------
+**atlas:setTilesetProperty(name,value)**
+
+Set a `name` and `value` as a property for the tileset. The `name` and `value` can only be strings, numbers, 
+or booleans.
+
+---------------------------------------------------------------------------------------------------
+**value = atlas:getProperty(index)[name]**
+
+Tile properties can be retrieved this way. Note that `index = local_id + 1`.

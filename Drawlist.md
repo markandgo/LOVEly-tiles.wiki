@@ -103,4 +103,17 @@ Draw all layers and pass additional arguments to each layer ( **layer:draw(...)*
 ---------------------------------------------------------------------------------------------------
 **drawlist(name)**
 
-Returns the layer for the given name
+Returns the layer for the given name.
+
+## TMX Related ########################
+
+The following functions are available when using the TMX loader.
+
+**drawlist:getLayerName(name)**
+
+Returns a layer given its name.
+
+---------------------------------------------------------------------------------------------------
+**drawlist:getAtlas(name)**
+
+Returns an atlas given its name.
