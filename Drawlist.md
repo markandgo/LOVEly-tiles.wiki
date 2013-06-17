@@ -10,23 +10,22 @@ or
 Returns a new drawlist object for managing layers.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:getLayer(index)**
+**drawlist:getLayer(name)**
 
-Returns the layer at the given index.
-
----------------------------------------------------------------------------------------------------
-**drawlist:insert(layer,index[,xtransfactor,ytransfactor,isDrawable])**
-
-Insert a layer at the given index; it works similar to **table.insert**. A layer is a generic table with a 
-draw method ( **layer:draw** ). The list must be continuous such that 1,2,3,... are the indices of each layer. 
-**xtransfactor** `default: 1` and **ytransfactor** `default: xtransfactor` affects how much translation is 
-done with **drawlist:setTranslation** such that **translation = transfactor * delta**. **isDrawable** 
-`default: true` accepts a boolean; the layer is invisible if `false`.
+Returns the layer for the given name.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:remove(index)**
+**drawlist:insert(layer,name[,xtransfactor,ytransfactor,isDrawable])**
 
-Remove a layer at the given index.
+Insert a layer for the given name; it works similar to **table.insert**. A layer is a generic table with a 
+draw method ( **layer:draw** ). **xtransfactor** `default: 1` and **ytransfactor** `default: xtransfactor` 
+affects how much translation is done with **drawlist:setTranslation** such that **translation = transfactor 
+* delta**. **isDrawable** `default: true` accepts a boolean; the layer is invisible if `false`.
+
+---------------------------------------------------------------------------------------------------
+**drawlist:remove(name)**
+
+Remove a layer for the given name.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:removeAll()**
@@ -34,12 +33,12 @@ Remove a layer at the given index.
 Remove all layers.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:swap(index,index2)**
+**drawlist:swap(name1,name2)**
 
-Swap two layers given their indices.
+Swap two layers given their names.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:move(index,direction)**
+**drawlist:move(name,direction)**
 
 Move a layer "up"/"down"/"front"/"back". Layers on the bottom are prioritized first, and the front layer is 
 drawn before every other layer.
@@ -55,12 +54,12 @@ Sort the layers with the given callback **func** like **table.sort**.
 Returns the total amount of layers in the drawlist.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:setDrawable(index,bool)**
+**drawlist:setDrawable(name,bool)**
 
 Sets true for the layer to be drawable.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:isDrawable(index)**
+**drawlist:isDrawable(name)**
 
 Returns true if the layer is drawable.
 
@@ -80,12 +79,12 @@ Sets the absolute translation.
 Get the total translation.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:setTransFactors(index,xfactor[,yfactor])**
+**drawlist:setTransFactors(name,xfactor[,yfactor])**
 
 Sets the x and y `default: xfactor` translation factors for the given layer.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:getTransFactors(index)**
+**drawlist:getTransFactors(name)**
 
 Returns two values: the first value is the x translation factor, and the second value is the y translation 
 factor
@@ -107,6 +106,6 @@ the function with the arguments (**layer[callback_name](layer,...)**)
 Draw all layers and pass additional arguments to each layer ( **layer:draw(...)** ).
 
 ---------------------------------------------------------------------------------------------------
-**drawlist(index)**
+**drawlist(name)**
 
-Returns the layer at the given index
+Returns the layer for the given name
