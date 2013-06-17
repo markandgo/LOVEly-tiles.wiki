@@ -28,9 +28,9 @@ affects how much translation is done with **drawlist:setTranslation** such that 
 Remove a layer for the given name.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:removeAll()**
+**drawlist:clear()**
 
-Remove all layers.
+Remove all layers and reset translations.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:swap(name1,name2)**
@@ -47,11 +47,6 @@ is drawn last.
 **drawlist:sort(func)**
 
 Sort the layers with the given callback **func** like **table.sort**.
-
----------------------------------------------------------------------------------------------------
-**drawlist:totalLayers()**
-
-Returns the total amount of layers in the drawlist.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:setDrawable(name,bool)**
