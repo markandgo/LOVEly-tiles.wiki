@@ -40,8 +40,8 @@ Swap two layers given their names.
 ---------------------------------------------------------------------------------------------------
 **drawlist:move(name,direction)**
 
-Move a layer "up"/"down"/"front"/"back". Layers on the bottom are prioritized first, and the front layer is 
-drawn before every other layer.
+Move a layer "up"/"down"/"top"/"bottom". Layers on the bottom are drawn first, and the top layer is 
+is drawn last.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:sort(func)**
