@@ -18,7 +18,7 @@ message.
 **loader.saveMap(map,path)**
 
 Saves the map to the specified path and filename. It also saves the atlas; the name can be optionally set 
-with **atlas:setAtlasName**. **map:setImageSource** must also be used so the loader can find the image when 
+with **atlas:setName**. **map:setImageSource** must also be used so the loader can find the image when 
 loading a map. The function returns true if the map is saved, else it returns a second value with the 
 error message.
 
@@ -32,7 +32,7 @@ message.
 **loader.saveDrawList(drawlist,path)**
 
 Saves the drawlist to the specified path and filename. It also saves each map layer and atlas; non-map layers 
-are ignored. The name of a map can be optionally set with **map:setLayerName**. The function 
+are ignored. The name of a map can be optionally set with **map:setName**. The function 
 returns true if the drawlist is saved, else it returns a second value with the error message.
 
 ---------------------------------------------------------------------------------------------------

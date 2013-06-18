@@ -4,8 +4,8 @@ allowed per layer. If a layer uses more than one tileset, the loader will error 
 A drawlist can also be saved as a tmx file with the tmx saver module (Only 
 maps/isomaps/objectgroups/imagelayers can be saved).
 
-The names of tilesets are stored with **atlas:setAtlasName**. The names of tilelayers 
-are stored with **layer:setLayerName**.
+The names of tilesets are stored with **atlas:setName**. The names of tilelayers 
+are stored with **layer:setName**.
 
 ---------------------------------------------------------------------------------------------------
 

@@ -64,12 +64,12 @@ Assigns a custom value to an index.
 Returns the assigned value of an index.
 
 ---------------------------------------------------------------------------------------------------
-**atlas:setAtlasName(filename)**
+**atlas:setName(filename)**
 
 Set the name of the atlas. The name is also used when saving.
 
 ---------------------------------------------------------------------------------------------------
-**atlas:getAtlasName()**
+**atlas:getName()**
 
 Returns the atlas name.
 
