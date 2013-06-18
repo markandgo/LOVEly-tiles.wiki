@@ -100,13 +100,12 @@ or booleans.
 ---------------------------------------------------------------------------------------------------
 **atlas:setAtlasName(filename)**
 
-Sets the filename (and path) of the atlas when saving. If nothing is set, the atlas is saved with a 
-default name, "atlasname.atlas".
+Set the name of the atlas. The name is also used when saving.
 
 ---------------------------------------------------------------------------------------------------
 **atlas:getAtlasName()**
 
-Returns the filename for the atlas.
+Returns the atlas name.
 
 ---------------------------------------------------------------------------------------------------
 **value = atlas:getProperty(index)[name]**

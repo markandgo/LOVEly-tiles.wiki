@@ -22,17 +22,17 @@ sorted by columns then by rows.
 ---------------------------------------------------------------------------------------------------
 **map:setLayerName(filename)**
 
-Sets the filename (and path) of the map when saving.
+Sets the name of the map. The name is also used when saving.
 
 ---------------------------------------------------------------------------------------------------
 **map:getLayerName()**
 
-Returns the filename of the map.
+Returns the name of the map.
 
 ---------------------------------------------------------------------------------------------------
 **map:setImageName(filename)**
 
-Sets the filename (and path) of the image. This **MUST** be set for the map loader to find the image.
+Sets the filename (and path) of the image. This **MUST** be set when using the TMX loader/saver.
 
 ---------------------------------------------------------------------------------------------------
 **map:getImageName()**

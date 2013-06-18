@@ -11,27 +11,29 @@ with the error message.
 ---------------------------------------------------------------------------------------------------
 **loader.loadAtlas(path)**
 
-Loads the atlas from the specified path and filename. If there was an error, return nothing and the error message.
+Loads the atlas from the specified path and filename. If there was an error, return nothing and the error 
+message.
 
 ---------------------------------------------------------------------------------------------------
 **loader.saveMap(map,path)**
 
-Saves the map to the specified path and filename. It also saves the atlas; the name and location of it is 
-dependent on using the optional **setAtlasPath**. **setImagePath** must also be used so the loader can find the 
-image when loading a map. The function returns true if the map is saved, else it returns a second value with the 
+Saves the map to the specified path and filename. It also saves the atlas; the name can be optionally set 
+with **atlas:setAtlasName**. **map:setImageName** must also be used so the loader can find the image when 
+loading a map. The function returns true if the map is saved, else it returns a second value with the 
 error message.
 
 ---------------------------------------------------------------------------------------------------
 **loader.loadMap(path)**
 
-Loads the map from the specified path and filename. If there was an error, return nothing and the error message.
+Loads the map from the specified path and filename. If there was an error, return nothing and the error 
+message.
 
 ---------------------------------------------------------------------------------------------------
 **loader.saveDrawList(drawlist,path)**
 
 Saves the drawlist to the specified path and filename. It also saves each map layer and atlas; non-map layers 
-are ignored. The name and location of a map depends on using the optional **setLayerPath**. The function returns 
-true if the map is saved, else it returns a second value with the error message.
+are ignored. The name of a map can be optionally set with **map:setLayerName**. The function 
+returns true if the drawlist is saved, else it returns a second value with the error message.
 
 ---------------------------------------------------------------------------------------------------
 **loader.loadDrawList(path)**
