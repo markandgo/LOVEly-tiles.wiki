@@ -111,6 +111,11 @@ located on the top left corner of tile (1,1). For example, to draw from tile (1,
 **map:setViewRange(1,1,2,2)**.
 
 ---------------------------------------------------------------------------------------------------
+**map:getViewRange()**
+
+Returns the current viewing range (**x1,y1,x2,y2**).
+
+---------------------------------------------------------------------------------------------------
 **map:draw([x,y,r,sx,sy,ox,oy,kx,ky])**
 
 Draws the map. The arguments are like the ones in love.graphics.draw. The draw origin is by default located at 
