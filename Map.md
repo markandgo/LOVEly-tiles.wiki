@@ -50,14 +50,14 @@ Returns the **atlas** used by the map.
 Returns the width and height of each tiles.
 
 ---------------------------------------------------------------------------------------------------
-**map:setAtlasIndex(tx,ty[,index,angle,flipx,flipy])**
+**map:setTile(tx,ty[,index,angle,flipx,flipy])**
 
 Assign an atlas index to a tile. The index parameter accepts a table or number like an atlas. If no index is 
 given, the tile will not be drawn. Assigning an index will reset the angle and flip status or use the optional 
 arguments.
 
 ---------------------------------------------------------------------------------------------------
-**map:getAtlasIndex(tx,ty)**
+**map:getTile(tx,ty)**
 
 Get the atlas index of a tile. Returns a number or nil if nothing is assigned.
 
@@ -124,7 +124,7 @@ the top left corner of tile (1,1).
 ---------------------------------------------------------------------------------------------------
 **map(tx,ty)**
 
-Shortcut for **map:getAtlasIndex**
+Shortcut for **map:getTile**
 
 ## TMX Related ########################
 
