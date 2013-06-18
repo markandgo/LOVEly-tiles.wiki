@@ -99,6 +99,7 @@ The imagelayer layer has the following table structure:
 ````lua
 	imagelayer = {
 		__element= 'imagelayer',
+		name     = layer_name,
 		trans    = trans (hex string),
 		image    = Image,
 		source   = source,
