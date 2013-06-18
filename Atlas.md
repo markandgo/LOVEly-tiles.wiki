@@ -54,12 +54,12 @@ the column index as the first element and the row index as the second element. F
 the number starts at 1 and count left to right from the first row to the last row.
 
 ---------------------------------------------------------------------------------------------------
-**atlas:setProperty(index,value)**
+**atlas:setqProperty(index,value)**
 
 Assigns a custom value to an index.
 
 ---------------------------------------------------------------------------------------------------
-**atlas:getProperty(index)**
+**atlas:getqProperty(index)**
 
 Returns the assigned value of an index.
 
@@ -108,6 +108,6 @@ Set a `name` and `value` as a property for the tileset. The `name` and `value` c
 or booleans.
 
 ---------------------------------------------------------------------------------------------------
-**value = atlas:getProperty(index)[name]**
+**value = atlas:getqProperty(index)[name]**
 
 Tile properties can be retrieved this way. Note that `index = local_id + 1`.

@@ -112,3 +112,14 @@ The following functions are available when using the TMX loader.
 **drawlist:getAtlas(name)**
 
 Returns an atlas given its name.
+
+---------------------------------------------------------------------------------------------------
+**drawlist:getMapProperty(name)**
+
+Returns `value` for the associated `name`. The properties are the same as the ones under map properties.
+
+---------------------------------------------------------------------------------------------------
+**drawlist:setMapProperty(name,value)**
+
+Set a `name` and `value` as a property for the map. The `name` and `value` can only be strings, numbers, 
+or booleans.
