@@ -22,24 +22,12 @@ sorted by columns then by rows.
 ---------------------------------------------------------------------------------------------------
 **map:setLayerName(filename)**
 
-Sets the filename (and path) of the map when saving. The path is relative to the directory containing 
-the saved drawlist.
+Sets the filename (and path) of the map when saving.
 
 ---------------------------------------------------------------------------------------------------
 **map:getLayerName()**
 
 Returns the filename of the map.
-
----------------------------------------------------------------------------------------------------
-**map:setAtlasName(filename)**
-
-Sets the filename (and path) of the atlas when saving. The path is relative to the directory containing 
-the saved map. If nothing is set, the atlas is saved with a default name, "mapname.atlas".
-
----------------------------------------------------------------------------------------------------
-**map:getAtlasName()**
-
-Returns the relative path for the atlas.
 
 ---------------------------------------------------------------------------------------------------
 **map:setImageName(filename)**

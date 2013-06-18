@@ -98,6 +98,17 @@ Set a `name` and `value` as a property for the tileset. The `name` and `value` c
 or booleans.
 
 ---------------------------------------------------------------------------------------------------
+**atlas:setAtlasName(filename)**
+
+Sets the filename (and path) of the atlas when saving. If nothing is set, the atlas is saved with a 
+default name, "atlasname.atlas".
+
+---------------------------------------------------------------------------------------------------
+**atlas:getAtlasName()**
+
+Returns the filename for the atlas.
+
+---------------------------------------------------------------------------------------------------
 **value = atlas:getProperty(index)[name]**
 
 Tile properties can be retrieved this way. Note that `index = local_id + 1`.
