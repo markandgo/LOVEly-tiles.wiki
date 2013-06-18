@@ -20,7 +20,7 @@ the 2d array is accessed by `array[y][x]`. Empty tiles have the **0** index. For
 sorted by columns then by rows.
 
 ---------------------------------------------------------------------------------------------------
-**map:setName(filename)**
+**map:setName(name)**
 
 Sets the name of the map. The name is also used when saving.
 
