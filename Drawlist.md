@@ -93,7 +93,7 @@ Returns an iterator for the layers. It functions the same as **ipairs**.
 **drawlist:callback(callback_name,...)**
 
 Pass a callback and arguments to each layer in order. If a layer has a function with the matching name, call 
-the function with the arguments (**layer[callback_name](layer,...)**)
+the function with the arguments `layer[callback_name](layer,...)`
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:draw(...)**
