@@ -15,7 +15,7 @@ Returns a new drawlist object for managing layers.
 Returns the layer for the given name.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:insert(layer,name[,xtransfactor,ytransfactor,isDrawable])**
+**drawlist:insert(name,layer[,xtransfactor,ytransfactor,isDrawable])**
 
 Insert a layer for the given name; it works similar to **table.insert**. A layer is a generic table with a 
 draw method ( **layer:draw** ). **xtransfactor** `default: 1` and **ytransfactor** `default: xtransfactor` 
