@@ -64,6 +64,16 @@ Assigns a custom value to an index.
 Returns the assigned value of an index.
 
 ---------------------------------------------------------------------------------------------------
+**atlas:setAtlasName(filename)**
+
+Set the name of the atlas. The name is also used when saving.
+
+---------------------------------------------------------------------------------------------------
+**atlas:getAtlasName()**
+
+Returns the atlas name.
+
+---------------------------------------------------------------------------------------------------
 **atlas:draw(image,index[,...])**
 
 Draws a quad with the specified image and index. **...** are standard drawing arguments in LOVE.
@@ -96,16 +106,6 @@ Returns `value` for the associated `name`. The properties are the same as the on
 
 Set a `name` and `value` as a property for the tileset. The `name` and `value` can only be strings, numbers, 
 or booleans.
-
----------------------------------------------------------------------------------------------------
-**atlas:setAtlasName(filename)**
-
-Set the name of the atlas. The name is also used when saving.
-
----------------------------------------------------------------------------------------------------
-**atlas:getAtlasName()**
-
-Returns the atlas name.
 
 ---------------------------------------------------------------------------------------------------
 **value = atlas:getProperty(index)[name]**
