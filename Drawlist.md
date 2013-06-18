@@ -19,8 +19,7 @@ Returns the layer for the given name.
 
 Insert a layer for the given name; it works similar to **table.insert**. A layer is a generic table with a 
 draw method ( **layer:draw** ). **xtransfactor** `default: 1` and **ytransfactor** `default: xtransfactor` 
-affects how much translation is done with **drawlist:setTranslation** such that **translation = transfactor 
-* delta**. **isDrawable** `default: true` accepts a boolean; the layer is invisible if `false`.
+affects how much translation is done with **drawlist:setTranslation** such that `translation = transfactor * delta`. **isDrawable** `default: true` accepts a boolean; the layer is invisible if `false`.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:remove(name)**
