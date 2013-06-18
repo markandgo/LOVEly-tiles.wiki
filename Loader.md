@@ -18,7 +18,7 @@ message.
 **loader.saveMap(map,path)**
 
 Saves the map to the specified path and filename. It also saves the atlas; the name can be optionally set 
-with **atlas:setAtlasName**. **map:setImageName** must also be used so the loader can find the image when 
+with **atlas:setAtlasName**. **map:setImageSource** must also be used so the loader can find the image when 
 loading a map. The function returns true if the map is saved, else it returns a second value with the 
 error message.
 

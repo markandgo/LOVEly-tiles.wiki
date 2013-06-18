@@ -30,12 +30,12 @@ Sets the name of the map. The name is also used when saving.
 Returns the name of the map.
 
 ---------------------------------------------------------------------------------------------------
-**map:setImageName(filename)**
+**map:setImageSource(filename)**
 
 Sets the filename (and path) of the image. This **MUST** be set when using the TMX loader/saver.
 
 ---------------------------------------------------------------------------------------------------
-**map:getImageName()**
+**map:getImageSource()**
 
 Returns the relative path to the image.
 

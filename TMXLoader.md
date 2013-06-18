@@ -103,7 +103,6 @@ The imagelayer layer has the following table structure:
 		trans    = trans (hex string),
 		image    = Image,
 		source   = source,
-		imagename= imagename,
 		width    = width,  -- imagelayer width
 		height   = height, -- imagelayer height
 	}
