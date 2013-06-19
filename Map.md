@@ -113,7 +113,7 @@ located on the top left corner of tile (1,1). For example, to draw from tile (1,
 ---------------------------------------------------------------------------------------------------
 **map:getViewRange()**
 
-Returns the current viewing range (**x1,y1,x2,y2**).
+Returns the current viewing range ( **x1,y1,x2,y2** ).
 
 ---------------------------------------------------------------------------------------------------
 **map:draw([x,y,r,sx,sy,ox,oy,kx,ky])**

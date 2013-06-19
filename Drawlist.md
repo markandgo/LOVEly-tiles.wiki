@@ -19,8 +19,8 @@ Returns the layer for the given name.
 
 Insert a layer for the given name; it works similar to **table.insert**. A layer is a generic table with a 
 draw method ( **layer:draw** ). **xtranscale** `default: 1` and **ytranscale** `default: xtranscale` 
-affects how much translation is done with **drawlist:setTranslation** such that **translation = transcale 
-* delta**. **isDrawable** `default: true` accepts a boolean; the layer is invisible if `false`.
+affects how much translation is done with **drawlist:setTranslation** . **isDrawable** `default: true` 
+accepts a boolean; the layer is invisible if `false`.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:remove(name)**
@@ -93,7 +93,7 @@ Returns an iterator for the layers. It functions the same as **ipairs**.
 **drawlist:callback(callback_name,...)**
 
 Pass a callback and arguments to each layer in order. If a layer has a function with the matching name, call 
-the function with the arguments (**layer[callback_name](layer,...)**)
+the function with the arguments `layer[callback_name](layer,...)`
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:draw(...)**
