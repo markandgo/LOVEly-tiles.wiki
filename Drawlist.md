@@ -15,11 +15,11 @@ Returns a new drawlist object for managing layers.
 Returns the layer for the given name.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:insert(name,layer[,xtransfactor,ytransfactor,isDrawable])**
+**drawlist:insert(name,layer[,xtranscale,ytranscale,isDrawable])**
 
 Insert a layer for the given name; it works similar to **table.insert**. A layer is a generic table with a 
-draw method ( **layer:draw** ). **xtransfactor** `default: 1` and **ytransfactor** `default: xtransfactor` 
-affects how much translation is done with **drawlist:setTranslation** such that **translation = transfactor 
+draw method ( **layer:draw** ). **xtranscale** `default: 1` and **ytranscale** `default: xtranscale` 
+affects how much translation is done with **drawlist:setTranslation** such that **translation = transcale 
 * delta**. **isDrawable** `default: true` accepts a boolean; the layer is invisible if `false`.
 
 ---------------------------------------------------------------------------------------------------
@@ -74,12 +74,12 @@ Sets the absolute translation.
 Get the total translation.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:setTransFactors(name,xfactor[,yfactor])**
+**drawlist:setTranslationScale(name,xscale[,yscale])**
 
-Sets the x and y `default: xfactor` translation factors for the given layer.
+Sets the x and y `default: xscale` translation factors for the given layer.
 
 ---------------------------------------------------------------------------------------------------
-**drawlist:getTransFactors(name)**
+**drawlist:getTranslationScale(name)**
 
 Returns two values: the first value is the x translation factor, and the second value is the y translation 
 factor
