@@ -61,7 +61,7 @@ Returns true if the layer is drawable.
 ---------------------------------------------------------------------------------------------------
 **drawlist:translate(dx,dy)**
 
-Translates the drawlist and apply the translation factors per layer.
+Translates the drawlist.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:setTranslation(x,y)**
@@ -76,13 +76,13 @@ Get the total translation.
 ---------------------------------------------------------------------------------------------------
 **drawlist:setTranslationScale(name,xscale[,yscale])**
 
-Sets the x and y `default: xscale` translation factors for the given layer.
+Sets the x and y `default: xscale` translation scale for the given layer.
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:getTranslationScale(name)**
 
-Returns two values: the first value is the x translation factor, and the second value is the y translation 
-factor
+Returns two values: the first value is the x translation scale, and the second value is the y translation 
+scale
 
 ---------------------------------------------------------------------------------------------------
 **drawlist:iterate()**
@@ -98,7 +98,7 @@ the function with the arguments `layer[callback_name](layer,...)`
 ---------------------------------------------------------------------------------------------------
 **drawlist:draw(...)**
 
-Draw all layers and pass additional arguments to each layer ( **layer:draw(...)** ).
+Draw and translate all layers and pass additional arguments to each layer ( **layer:draw(...)** ).
 
 ---------------------------------------------------------------------------------------------------
 **drawlist(name)**
