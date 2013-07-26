@@ -104,15 +104,9 @@ Returns `x,y`, which are the tile offsets of the tileset.
 Sets the tile offsets for the tileset.
 
 ---------------------------------------------------------------------------------------------------
-**atlas:getTilesetProperty(name)**
+**atlas:getTilesetProperties()**
 
-Returns `value` for the associated `name`. The properties are the same as the ones under tileset properties.
-
----------------------------------------------------------------------------------------------------
-**atlas:setTilesetProperty(name,value)**
-
-Set a `name` and `value` as a property for the tileset. The `name` and `value` can only be strings, numbers, 
-or booleans.
+Returns the table containing the tileset properties where `value = table[name]`.
 
 ---------------------------------------------------------------------------------------------------
 **value = atlas:getqProperty(index)[name]**

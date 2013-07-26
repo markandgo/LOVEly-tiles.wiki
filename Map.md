@@ -140,12 +140,6 @@ Returns the opacity of the layer.
 Sets the opacity of the layer. It must be value from 0 to 1.
 
 ---------------------------------------------------------------------------------------------------
-**map:getLayerProperty(name)**
+**map:getLayerProperties()**
 
-Returns `value` for the associated `name`. The properties are the same as the ones under layer properties.
-
----------------------------------------------------------------------------------------------------
-**map:setLayerProperty(name,value)**
-
-Set a `name` and `value` as a property for the layer. The `name` and `value` can only be strings, numbers, 
-or booleans.
+Returns the table containing the layer properties where `value = table[name]`
