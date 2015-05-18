@@ -20,7 +20,7 @@ Sets a value for the given grid coordinates. The coordinates must be integers.
 Returns the value associated with the given coordinates.
 
 ---------------------------------------------------------------------------------------------------
-**grid:clear(x,y,v)**
+**grid:clear()**
 
 Clears the grid of all values.
 
